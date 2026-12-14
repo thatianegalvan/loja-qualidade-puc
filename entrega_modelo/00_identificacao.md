@@ -3,8 +3,8 @@
 Preencha todos os campos. Valores fora do formato impedem a validação.
 Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus requisitos e seu módulo.
 
-- **Nome:** <<PREENCHER>>
-- **Matrícula:** <<PREENCHER>>
+- **Nome:** Thatiane Aparecida Galvan
+- **Matrícula:** 255071
 - **Sistema operacional:** <<PREENCHER: Windows, macOS ou Linux (distribuição)>>
 - **Versão do sistema operacional:** <<PREENCHER: ex. Windows 11 23H2, macOS 15.2, Ubuntu 24.04>>
 - **Versão do Python:** <<PREENCHER: saída de python --version, ex. 3.13.2>>
@@ -21,7 +21,7 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 
 | Etapa | Hora de término (HH:MM) | Commit (hash curto) |
 |---|---|---|
-| 1. Instalação e verificação | <<PREENCHER>> | <<PREENCHER>> |
+| 1. Instalação e verificação | 10:49| |
 | 2. Dados e quatro leituras | <<PREENCHER>> | <<PREENCHER>> |
 | 3. Modelo de risco | <<PREENCHER>> | <<PREENCHER>> |
 | 4. Casos com IA | <<PREENCHER>> | <<PREENCHER>> |
