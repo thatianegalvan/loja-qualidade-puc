@@ -1,7 +1,7 @@
 {
   "evidence": {
     "format_version": "1.0",
-    "generated_at": "2026-12-14T17:27:00-03:00",
+    "generated_at": "2026-12-14T17:33:38-03:00",
     "environment": {
       "os": "Linux",
       "os_release": "5.15.0-198-generic",
@@ -237,5 +237,5 @@
       }
     ]
   },
-  "sha256": "794c385832dd20d5bd2ed526ec3ce0023a93820be6197f7600091ac7722bda5c"
+  "sha256": "d67619d25d6c823755e93c5e165ca9712ffd618f3b7b673f92e226a08a8dcd74"
 }

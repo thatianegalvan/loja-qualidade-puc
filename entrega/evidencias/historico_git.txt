@@ -1,3 +1,4 @@
+c432c86|2026-12-14T17:28:13-03:00|Thatiane Galvan|etapa 5: cobertura e quality gate
 c8ac222|2026-12-14T17:17:13-03:00|Thatiane Galvan|etapa 5: cobertura e quality gate
 5757678|2026-12-14T16:07:37-03:00|Thatiane Galvan|etapa 4: casos gerados com ia e revisao humana
 1b365af|2026-12-14T13:46:30-03:00|Thatiane Galvan|etapa 3: Modulo de risco
