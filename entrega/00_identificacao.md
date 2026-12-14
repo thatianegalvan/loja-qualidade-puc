@@ -1,0 +1,29 @@
+# 00 — Identificação
+
+Preencha todos os campos. Valores fora do formato impedem a validação.
+Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus requisitos e seu módulo.
+
+- **Nome:** Thatiane Aparecida Galvan
+- **Matrícula:** 255071
+- **Sistema operacional:** Linux (ubuntu)
+- **Versão do sistema operacional:** Linux Mint 21.2
+- **Versão do Python:** Python 3.12.16
+- **Cenário:** Loja Qualidade — cenário oficial do Projeto Final
+- **Semente:** 20260615
+- **Data e hora de início:** 2026-12-14T09:10
+- **Requisitos atribuídos:** REQ-PED-002, REQ-EST-001
+- **Módulo atribuído:** estoque
+- **Ferramenta de IA:**  Gemini
+- **Versão da ferramenta de IA:** Google student
+- **Data de uso da IA:** 2026-12-14 
+## Linha do tempo (preencha ao terminar cada etapa)
+
+| Etapa | Hora de término (HH:MM) | Commit (hash curto) |
+|---|---|---|
+| 1. Instalação e verificação | 10:49| git commit -m "base: laboratório instalado"|
+| 2. Dados e quatro leituras | <<PREENCHER>> | <<PREENCHER>> |
+| 3. Modelo de risco | <<PREENCHER>> | <<PREENCHER>> |
+| 4. Casos com IA | <<PREENCHER>> | <<PREENCHER>> |
+| 5. Cobertura e Quality Gate | <<PREENCHER>> | <<PREENCHER>> |
+| 6. Evidência ausente | <<PREENCHER>> | <<PREENCHER>> |
+| 7. Decisão, IA e ética, entrega | <<PREENCHER>> | <<PREENCHER>> |

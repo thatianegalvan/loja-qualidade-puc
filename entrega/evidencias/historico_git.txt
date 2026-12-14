@@ -1,0 +1,149 @@
+commit 5e5e7d53b3472fe852335505a659989ce0c0c3de
+Author: Thatiane Galvan <thatianegalvan@gmail.com>
+Date:   Mon Dec 14 11:41:58 2026 -0300
+
+    base: laboratório instalado
+
+ entrega_modelo/00_identificacao.md | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit 3d5bbbd2b8a99a949c78888586e63f506ba4d697
+Author: rodrigosantos <rodrygofsantos@gmail.com>
+Date:   Fri Dec 4 16:18:10 2026 -0300
+
+    Laboratorio Loja Qualidade PUC - base do Projeto Final (fonte 8a67d47)
+
+ .gitattributes                                     |   3 +
+ .gitignore                                         |  22 +
+ AVALIACAO.md                                       | 335 +++++++++++
+ README.md                                          |  88 +++
+ RUBRICA.md                                         | 277 ++++++++++
+ _python.bat                                        |  17 +
+ artifacts/executions/.gitkeep                      |   1 +
+ config/__init__.py                                 |   1 +
+ config/settings.py                                 |  90 +++
+ config/urls.py                                     |  13 +
+ config/wsgi.py                                     |   6 +
+ data/raw/.gitkeep                                  |   1 +
+ data/treated/.gitkeep                              |   1 +
+ docs/ARQUITETURA.md                                |  30 +
+ docs/DADOS.md                                      |  31 ++
+ docs/DESENVOLVIMENTO.md                            |  34 ++
+ docs/GATE_E_BOT.md                                 |  22 +
+ docs/MODELO.md                                     |  35 ++
+ docs/REFERENCIAS.md                                |  13 +
+ docs/REQUISITOS.md                                 |  58 ++
+ docs/TESTES_E_EXECUTOR.md                          |  39 ++
+ entrega_modelo/00_identificacao.md                 |  30 +
+ entrega_modelo/01_dados_indicadores.md             |  45 ++
+ entrega_modelo/02_modelo_risco.md                  |  29 +
+ entrega_modelo/03_casos_ia/casos.json              |   4 +
+ entrega_modelo/03_casos_ia/prompt_completo.txt     |   1 +
+ entrega_modelo/03_casos_ia/resposta_bruta.txt      |   1 +
+ entrega_modelo/03_casos_ia/revisao_humana.md       |  25 +
+ entrega_modelo/04_cobertura_gate.md                |  38 ++
+ entrega_modelo/05_decisao_release.md               |  29 +
+ entrega_modelo/06_ia_etica.md                      |  50 ++
+ entrega_modelo/OPCIONAL_falha_instalacao.md        |  16 +
+ entrega_modelo/evidencias/LEIA-ME.md               |  11 +
+ iniciar.bat                                        |  12 +
+ iniciar.sh                                         |  14 +
+ laboratorio/__init__.py                            |   1 +
+ laboratorio/activity.py                            | 204 +++++++
+ laboratorio/apps.py                                |   7 +
+ laboratorio/bot.py                                 |  43 ++
+ laboratorio/case_adapter.py                        | 110 ++++
+ laboratorio/context_processors.py                  |  12 +
+ laboratorio/data_pipeline.py                       | 157 ++++++
+ laboratorio/evidence_export.py                     | 128 +++++
+ laboratorio/executor.py                            | 139 +++++
+ laboratorio/forms.py                               | 112 ++++
+ laboratorio/gate.py                                | 264 +++++++++
+ laboratorio/guide.py                               | 241 ++++++++
+ .../management/commands/exportar_evidencias.py     |  29 +
+ .../management/commands/generate_lab_data.py       |  16 +
+ .../management/commands/measure_demo_evidence.py   |  36 ++
+ laboratorio/management/commands/reset_lab.py       |  38 ++
+ laboratorio/management/commands/run_lab_cases.py   |  29 +
+ laboratorio/management/commands/seed_demo.py       |  99 ++++
+ .../management/commands/train_risk_model.py        |  15 +
+ laboratorio/migrations/0001_initial.py             | 209 +++++++
+ .../0002_testexecution_scenario_revision.py        |  18 +
+ laboratorio/migrations/__init__.py                 |   1 +
+ laboratorio/ml.py                                  | 107 ++++
+ laboratorio/models.py                              | 178 ++++++
+ laboratorio/reporting.py                           | 162 ++++++
+ laboratorio/scenarios.py                           |  28 +
+ laboratorio/templatetags/__init__.py               |   1 +
+ laboratorio/templatetags/lab_tags.py               |  22 +
+ laboratorio/test_schema.py                         |  98 ++++
+ laboratorio/urls.py                                |  32 ++
+ laboratorio/views.py                               | 475 ++++++++++++++++
+ loja/__init__.py                                   |   1 +
+ loja/apps.py                                       |   7 +
+ loja/context_processors.py                         |  16 +
+ loja/domain.py                                     |  62 +++
+ loja/forms.py                                      |  25 +
+ loja/migrations/0001_initial.py                    | 148 +++++
+ loja/migrations/__init__.py                        |   1 +
+ loja/models.py                                     | 129 +++++
+ loja/services.py                                   | 164 ++++++
+ loja/templatetags/__init__.py                      |   1 +
+ loja/templatetags/money.py                         |  17 +
+ loja/templatetags/store.py                         |  52 ++
+ loja/urls.py                                       |  22 +
+ loja/views.py                                      | 156 ++++++
+ manage.py                                          |  19 +
+ preparar.bat                                       |  12 +
+ preparar.sh                                        |  14 +
+ pyproject.toml                                     |  27 +
+ requirements.txt                                   |  20 +
+ schemas/test-package-v1.json                       |  31 ++
+ setup_lab.py                                       | 196 +++++++
+ static/css/app.css                                 | 613 +++++++++++++++++++++
+ static/img/hero-loja.svg                           |  18 +
+ static/img/produtos/caderno.svg                    |  10 +
+ static/img/produtos/cafe.svg                       |  17 +
+ static/img/produtos/generico.svg                   |   7 +
+ static/img/produtos/livro.svg                      |  10 +
+ static/js/app.js                                   | 112 ++++
+ static/js/charts.js                                |   2 +
+ static/js/guide.js                                 |  44 ++
+ templates/base.html                                |  51 ++
+ templates/laboratorio/_gate_panel.html             |  43 ++
+ templates/laboratorio/_indicator.html              |   6 +
+ templates/laboratorio/_nav.html                    |   1 +
+ templates/laboratorio/_progress.html               |  13 +
+ templates/laboratorio/_report_field.html           |  13 +
+ templates/laboratorio/_sidebar.html                | 109 ++++
+ templates/laboratorio/_status_badge.html           |   3 +
+ templates/laboratorio/bot.html                     |   3 +
+ templates/laboratorio/coverage.html                |   4 +
+ templates/laboratorio/dashboard.html               |   9 +
+ templates/laboratorio/data_quality.html            |   9 +
+ templates/laboratorio/edit_case.html               |   4 +
+ templates/laboratorio/evidence.html                |   4 +
+ templates/laboratorio/execution_detail.html        |   6 +
+ templates/laboratorio/executions.html              |   3 +
+ templates/laboratorio/gate.html                    |  72 +++
+ templates/laboratorio/guide.html                   | 167 ++++++
+ templates/laboratorio/import_cases.html            |   3 +
+ templates/laboratorio/overview.html                | 130 +++++
+ templates/laboratorio/prediction.html              |   8 +
+ templates/laboratorio/report.html                  | 185 +++++++
+ templates/laboratorio/reset.html                   |  18 +
+ templates/laboratorio/scenarios.html               |   6 +
+ templates/laboratorio/test_cases.html              |   9 +
+ templates/loja/_steps.html                         |   5 +
+ templates/loja/_store_nav.html                     |   8 +
+ templates/loja/cart.html                           |  56 ++
+ templates/loja/catalog.html                        |  64 +++
+ templates/loja/checkout.html                       |  39 ++
+ templates/loja/customer_form.html                  |   4 +
+ templates/loja/customers.html                      |   4 +
+ templates/loja/order_detail.html                   |  14 +
+ templates/loja/orders.html                         |  13 +
+ templates/loja/product_detail.html                 |  31 ++
+ templates/registration/login.html                  |  13 +
+ tools/validar_entrega.py                           | 452 +++++++++++++++
+ 133 files changed, 7968 insertions(+)

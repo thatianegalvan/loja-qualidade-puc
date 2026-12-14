@@ -5,23 +5,22 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 
 - **Nome:** Thatiane Aparecida Galvan
 - **Matrícula:** 255071
-- **Sistema operacional:** <<PREENCHER: Windows, macOS ou Linux (distribuição)>>
-- **Versão do sistema operacional:** <<PREENCHER: ex. Windows 11 23H2, macOS 15.2, Ubuntu 24.04>>
-- **Versão do Python:** <<PREENCHER: saída de python --version, ex. 3.13.2>>
+- **Sistema operacional:** Linux (ubuntu)
+- **Versão do sistema operacional:** Linux Mint 21.2
+- **Versão do Python:** Python 3.12.16
 - **Cenário:** Loja Qualidade — cenário oficial do Projeto Final
 - **Semente:** 20260615
-- **Data e hora de início:** <<PREENCHER: AAAA-MM-DDTHH:MM, ex. 2026-12-10T14:05>>
-- **Requisitos atribuídos:** <<PREENCHER: dois requisitos REQ-..., ex. REQ-CUP-002 e REQ-EST-001>>
-- **Módulo atribuído:** <<PREENCHER: um de checkout, cupons, carrinho, estoque, pagamento>>
-- **Ferramenta de IA:** <<PREENCHER: nome, ex. ChatGPT, Claude, Gemini, Copilot>>
-- **Versão da ferramenta de IA:** <<PREENCHER: modelo/versão exibido na ferramenta>>
-- **Data de uso da IA:** <<PREENCHER: AAAA-MM-DD>>
-
+- **Data e hora de início:** 2026-12-14T09:10
+- **Requisitos atribuídos:** REQ-PED-002, REQ-EST-001
+- **Módulo atribuído:** estoque
+- **Ferramenta de IA:**  Gemini
+- **Versão da ferramenta de IA:** Google student
+- **Data de uso da IA:** 2026-12-14 
 ## Linha do tempo (preencha ao terminar cada etapa)
 
 | Etapa | Hora de término (HH:MM) | Commit (hash curto) |
 |---|---|---|
-| 1. Instalação e verificação | 10:49| |
+| 1. Instalação e verificação |11:46| git commit -m "base: laboratório instalado" [main 5e5e7d5]|
 | 2. Dados e quatro leituras | <<PREENCHER>> | <<PREENCHER>> |
 | 3. Modelo de risco | <<PREENCHER>> | <<PREENCHER>> |
 | 4. Casos com IA | <<PREENCHER>> | <<PREENCHER>> |
