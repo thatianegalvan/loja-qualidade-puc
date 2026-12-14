@@ -22,7 +22,7 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 |---|---|---|
 | 1. Instalação e verificação |11:46| git commit -m "base: laboratório instalado" [main 5e5e7d5]|
 | 2. Dados e quatro leituras |13:26| git commit -m "etapa 2: dados e indicadores do modulo estoque" [main cb122dd]|
-| 3. Modelo de risco | <<PREENCHER>> | <<PREENCHER>> |
+| 3. Modelo de risco |13:48| git commit -m "etapa 3: Modulo de risco" [main 1b365af] |
 | 4. Casos com IA | <<PREENCHER>> | <<PREENCHER>> |
 | 5. Cobertura e Quality Gate | <<PREENCHER>> | <<PREENCHER>> |
 | 6. Evidência ausente | <<PREENCHER>> | <<PREENCHER>> |
