@@ -1,4 +1,35 @@
 {
   "schema_version": "1.0",
-  "cases": []
+  "cases": [
+    {
+      "identifier": "IA-FRONTEIRA-01",
+      "requirement_id": "REQ-EST-001",
+      "description": "Comprar exatamente o estoque disponivel na fronteira",
+      "scenario_type": "boundary",
+      "operation": "check_stock",
+      "inputs": {
+        "stock": 5,
+        "quantity": 5
+      },
+      "expected": {
+        "accepted": true,
+        "stock_after": 0
+      }
+    },
+    {
+      "identifier": "IA-RISCO-02",
+      "requirement_id": "REQ-PED-002",
+      "description": "Repetir checkout com a mesma chave de idempotencia criando um unico pedido",
+      "scenario_type": "relevant_risk",
+      "operation": "repeat_checkout",
+      "inputs": {
+        "idempotency_key": "KEY-001",
+        "quantity": 1
+      },
+      "expected": {
+        "accepted": true,
+        "order_count": 1
+      }
+    }
+  ]
 }
