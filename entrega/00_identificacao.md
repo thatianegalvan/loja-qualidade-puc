@@ -25,5 +25,5 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 | 3. Modelo de risco |13:48| git commit -m "etapa 3: Modulo de risco" [main 1b365af] |
 | 4. Casos com IA |16:08|git commit -m "etapa 4: casos gerados com ia e revisao humana" [main 5757678] |
 | 5. Cobertura e Quality Gate | 17:16| git commit -m "etapa 5: cobertura e quality gate" |
-| 6. Evidência ausente | 17:28|  |
+| 6. Evidência ausente | 17:28| git commit -m "etapa 6: evidencia ausente " |
 | 7. Decisão, IA e ética, entrega | <<PREENCHER>> | <<PREENCHER>> |
