@@ -1,3 +1,5 @@
+5c5199b|2026-12-14T18:01:00-03:00|Thatiane Galvan|etapa 8: uso responsavel da ia e reflexao etica
+5268bfd|2026-12-14T17:59:37-03:00|Thatiane Galvan|etapa 8: uso responsavel da ia e reflexao etica
 f4e404b|2026-12-14T17:55:42-03:00|Thatiane Galvan|etapa 7:decisao release
 e241309|2026-12-14T17:37:49-03:00|Thatiane Galvan|etapa 6: evidencia ausente
 c432c86|2026-12-14T17:28:13-03:00|Thatiane Galvan|etapa 5: cobertura e quality gate
