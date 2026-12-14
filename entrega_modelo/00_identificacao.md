@@ -21,7 +21,7 @@ Use `python tools/validar_entrega.py --atribuicao SUA_MATRICULA` para obter seus
 | Etapa | Hora de término (HH:MM) | Commit (hash curto) |
 |---|---|---|
 | 1. Instalação e verificação |11:46| git commit -m "base: laboratório instalado" [main 5e5e7d5]|
-| 2. Dados e quatro leituras | <<PREENCHER>> | <<PREENCHER>> |
+| 2. Dados e quatro leituras |13:26| git commit -m "etapa 2: dados e indicadores do modulo estoque" [main cb122dd]|
 | 3. Modelo de risco | <<PREENCHER>> | <<PREENCHER>> |
 | 4. Casos com IA | <<PREENCHER>> | <<PREENCHER>> |
 | 5. Cobertura e Quality Gate | <<PREENCHER>> | <<PREENCHER>> |
